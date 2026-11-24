@@ -5,7 +5,7 @@ Ingeniería del Software II, curso 2026-27. Parte de testing, **Problema 3: reco
 | Paso | Responsable |
 |---|---|
 | Paso 1. Implementación del programa | **Pareja 3**: Alejandro y Roberto |
-| Paso 2. Diseño de casos de prueba (ejercicio teórico) | Pareja 1 |
+| Paso 2. Diseño de casos de prueba (ejercicio teórico) | **Pareja 1**: Ana y Carlos |
 | Paso 3. Implementación de las pruebas en JUnit | Pareja 2 |
 
 El código está en la rama `develop`.
