@@ -1,0 +1,15 @@
+caso,humedad,temperatura,lluvia,hora,esperado
+# Paso 2 de la pareja 1 (Carlos y Ana). Cobertura de decisiones (apartado 8): 11 casos con lectura; el TC 1 (lectura nula) está en RecomendadorRiegoTest
+# Columnas: caso, humedad (%), temperatura (ºC), previsión de lluvia, hora (null = sin hora), resultado esperado
+# El resultado esperado es una constante de Recomendacion o el nombre de la excepción que se lanza
+DC-2,80,0,false,09:00,DRENAJE_EMERGENCIA
+DC-3,5,15,false,14:00,RIEGO_CRITICO
+DC-4,30,15,true,09:00,NO_REGAR
+DC-5,15,35,false,14:00,POSPONER_RIEGO
+DC-6,15,35,false,09:00,RIEGO_INTENSO
+DC-7,30,35,false,14:00,POSPONER_RIEGO
+DC-8,30,35,false,09:00,RIEGO_LIGERO
+DC-9,50,15,false,09:00,SIN_ACCION
+DC-10,150,15,false,09:00,HumedadInvalidaException
+DC-11,50,70,false,09:00,TemperaturaInvalidaException
+DC-12,50,15,false,null,HoraInvalidaException
