@@ -1,0 +1,28 @@
+caso,humedad,temperatura,lluvia,hora,esperado
+# Paso 2 de la pareja 1 (Carlos y Ana). Cobertura MC/DC (apartado 9): 24 casos con lectura; el TC 0 (lectura nula) está en RecomendadorRiegoTest
+# Columnas: caso, humedad (%), temperatura (ºC), previsión de lluvia, hora (null = sin hora), resultado esperado
+# El resultado esperado es una constante de Recomendacion o el nombre de la excepción que se lanza
+MCDC-1,80,0,false,09:00,DRENAJE_EMERGENCIA
+MCDC-2,50,0,false,09:00,SIN_ACCION
+MCDC-3,80,15,false,09:00,SIN_ACCION
+MCDC-4,5,15,false,14:00,RIEGO_CRITICO
+MCDC-5,5,15,false,09:00,SIN_ACCION
+MCDC-6,50,15,false,14:00,SIN_ACCION
+MCDC-7,30,15,true,09:00,NO_REGAR
+MCDC-8,50,15,true,09:00,SIN_ACCION
+MCDC-9,30,15,false,09:00,SIN_ACCION
+MCDC-10,15,35,false,09:00,RIEGO_INTENSO
+MCDC-11,30,35,false,09:00,RIEGO_LIGERO
+MCDC-12,15,15,false,09:00,SIN_ACCION
+MCDC-13,15,35,false,14:00,POSPONER_RIEGO
+MCDC-14,50,35,false,09:00,SIN_ACCION
+MCDC-15,40,35,true,09:00,SIN_ACCION
+MCDC-16,30,35,false,14:00,POSPONER_RIEGO
+MCDC-17,50,15,false,20:00,SIN_ACCION
+MCDC-18,NaN,15,false,09:00,HumedadInvalidaException
+MCDC-19,-10,15,false,09:00,HumedadInvalidaException
+MCDC-20,150,15,false,09:00,HumedadInvalidaException
+MCDC-21,50,NaN,false,09:00,TemperaturaInvalidaException
+MCDC-22,50,-50,false,09:00,TemperaturaInvalidaException
+MCDC-23,50,70,false,09:00,TemperaturaInvalidaException
+MCDC-24,50,15,false,null,HoraInvalidaException

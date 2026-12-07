@@ -1,0 +1,31 @@
+caso,humedad,temperatura,lluvia,hora,esperado
+# Paso 2 de la pareja 1 (Carlos y Ana). Each use (apartado 6): 26 casos con lectura; el TC 27 (lectura nula) está en RecomendadorRiegoTest
+# Columnas: caso, humedad (%), temperatura (ºC), previsión de lluvia, hora (null = sin hora), resultado esperado
+# El resultado esperado es una constante de Recomendacion o el nombre de la excepción que se lanza
+# Los TC 6, 17 y 22 tienen el resultado corregido: en el Paso 2 ponía Sin Acción (ver el informe del Paso 3 en la wiki)
+EU-1,-10,25,true,15:59,HumedadInvalidaException
+EU-2,-0.1,15,false,09:00,HumedadInvalidaException
+EU-3,0,-40,true,12:00,RIEGO_CRITICO
+EU-4,0.1,-39.9,false,11:59,SIN_ACCION
+EU-5,5,5,true,00:00,NO_REGAR
+EU-6,9.9,5.1,false,12:01,RIEGO_CRITICO
+EU-7,10,4.9,true,14:00,NO_REGAR
+EU-8,10.1,24.9,false,16:00,SIN_ACCION
+EU-9,15,-10,true,09:00,NO_REGAR
+EU-10,19.9,25,false,20:00,SIN_ACCION
+EU-11,20,25.1,true,15:59,NO_REGAR
+EU-12,20.1,35,false,12:00,POSPONER_RIEGO
+EU-13,30,60,true,00:00,NO_REGAR
+EU-14,39.9,-50,false,14:00,TemperaturaInvalidaException
+EU-15,40,-40.1,true,11:59,TemperaturaInvalidaException
+EU-16,40.1,60.1,false,16:01,TemperaturaInvalidaException
+EU-17,50,70,true,15:59,TemperaturaInvalidaException
+EU-18,59.9,NaN,false,09:00,TemperaturaInvalidaException
+EU-19,60,60,true,00:00,SIN_ACCION
+EU-20,60.1,4.9,false,16:00,DRENAJE_EMERGENCIA
+EU-21,80,59.9,true,15:59,SIN_ACCION
+EU-22,99.9,-10,false,12:00,DRENAJE_EMERGENCIA
+EU-23,100,25.1,true,12:01,SIN_ACCION
+EU-24,100.1,15,false,09:00,HumedadInvalidaException
+EU-25,150,35,false,12:00,HumedadInvalidaException
+EU-26,NaN,-10,true,20:00,HumedadInvalidaException
